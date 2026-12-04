@@ -17,8 +17,11 @@ export default function GuidanceShortsPage() {
 
       <video
         controls
+        preload="metadata"
+        playsInline
+        poster="/images/army-scene.svg"
         src={GUIDANCE_SHORT_VIDEO.src}
-        className="w-full max-h-[360px] rounded-xl bg-black"
+        className="mx-auto block aspect-[9/16] max-h-[520px] w-full rounded-2xl bg-black object-contain"
       >
         Aapka browser video tag support nahi karta.
       </video>
